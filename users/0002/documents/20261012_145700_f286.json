@@ -1,0 +1,83 @@
+{
+    "title": "mPult 12.10.26 перенос",
+    "cat": "cmv1240k7",
+    "rev": 2,
+    "items": [
+        {
+            "t": "Новый домен: mpult.kent-ok.site",
+            "h": true,
+            "l": 0,
+            "c": false,
+            "n": false,
+            "f": "",
+            "s": 0,
+            "col": "",
+            "img": "",
+            "iw": 0,
+            "ix": 0,
+            "iy": 0,
+            "ip": "below"
+        },
+        {
+            "t": "FTP аккаунт новый: 2af7b27abc15.hosting.myjino.ru, j92837638_mpult, Phone2020!",
+            "h": true,
+            "l": 0,
+            "c": false,
+            "n": false,
+            "f": "",
+            "s": 0,
+            "col": "",
+            "img": "",
+            "iw": 0,
+            "ix": 0,
+            "iy": 0,
+            "ip": "below"
+        },
+        {
+            "t": "Новая папка для синхронизации на компьютере: D:\\Мега\\mPult\\mpult",
+            "h": true,
+            "l": 0,
+            "c": false,
+            "n": false,
+            "f": "",
+            "s": 0,
+            "col": "",
+            "img": "",
+            "iw": 0,
+            "ix": 0,
+            "iy": 0,
+            "ip": "below"
+        },
+        {
+            "t": "Перенос на новый хостинг полностью со всеми данными",
+            "h": true,
+            "l": 0,
+            "c": false,
+            "n": false,
+            "f": "",
+            "s": 0,
+            "col": "",
+            "img": "",
+            "iw": 0,
+            "ix": 0,
+            "iy": 0,
+            "ip": "below"
+        },
+        {
+            "t": "Синхронизация с новой папкой на компьютере",
+            "h": true,
+            "l": 0,
+            "c": false,
+            "n": false,
+            "f": "",
+            "s": 0,
+            "col": "",
+            "img": "",
+            "iw": 0,
+            "ix": 0,
+            "iy": 0,
+            "ip": "below"
+        }
+    ],
+    "owner": 2
+}

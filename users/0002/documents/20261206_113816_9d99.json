@@ -1,0 +1,1309 @@
+{
+    "title": "Шинка",
+    "cat": "",
+    "rev": 27,
+    "updated": 1796549479,
+    "items": [
+        {
+            "t": "<b>Админка<\/b>",
+            "h": true,
+            "l": 0,
+            "c": false,
+            "n": false,
+            "nf": false,
+            "cl": false,
+            "cx": false,
+            "cc": [
+                {
+                    "v": "500",
+                    "op": "",
+                    "m": "sum",
+                    "up": true,
+                    "open": true
+                }
+            ],
+            "f": "",
+            "s": 0,
+            "col": "",
+            "bg": "#0547cc",
+            "img": "",
+            "iw": 0,
+            "ix": 0,
+            "iy": 0,
+            "ip": "below"
+        },
+        {
+            "t": "Шинка",
+            "h": true,
+            "l": 1,
+            "c": false,
+            "n": false,
+            "nf": false,
+            "cl": false,
+            "cx": false,
+            "cc": [
+                {
+                    "v": "500",
+                    "op": "",
+                    "m": "custom",
+                    "up": true,
+                    "open": true
+                }
+            ],
+            "f": "",
+            "s": 0,
+            "col": "",
+            "bg": "",
+            "img": "",
+            "iw": 0,
+            "ix": 0,
+            "iy": 0,
+            "ip": "below"
+        },
+        {
+            "t": "Аренда инструмента",
+            "h": true,
+            "l": 1,
+            "c": true,
+            "n": false,
+            "nf": false,
+            "cl": false,
+            "cx": false,
+            "cc": [
+                {
+                    "v": "0",
+                    "op": "",
+                    "m": "sum",
+                    "up": true,
+                    "open": true
+                }
+            ],
+            "f": "",
+            "s": 0,
+            "col": "",
+            "bg": "",
+            "img": "",
+            "iw": 0,
+            "ix": 0,
+            "iy": 0,
+            "ip": "below"
+        },
+        {
+            "t": "Список инструмента",
+            "h": true,
+            "l": 2,
+            "c": false,
+            "n": false,
+            "nf": false,
+            "cl": false,
+            "cx": false,
+            "cc": [
+                {
+                    "v": "0",
+                    "op": "",
+                    "m": "sum",
+                    "up": true,
+                    "open": true
+                }
+            ],
+            "f": "",
+            "s": 0,
+            "col": "",
+            "bg": "",
+            "img": "",
+            "iw": 0,
+            "ix": 0,
+            "iy": 0,
+            "ip": "below"
+        },
+        {
+            "t": "Заявки на аренду инструмента",
+            "h": true,
+            "l": 2,
+            "c": false,
+            "n": false,
+            "nf": false,
+            "cl": false,
+            "cx": false,
+            "cc": [
+                {
+                    "v": "0",
+                    "op": "",
+                    "m": "sum",
+                    "up": true,
+                    "open": true
+                }
+            ],
+            "f": "",
+            "s": 0,
+            "col": "",
+            "bg": "",
+            "img": "",
+            "iw": 0,
+            "ix": 0,
+            "iy": 0,
+            "ip": "below"
+        },
+        {
+            "t": "Пользователи",
+            "h": true,
+            "l": 1,
+            "c": true,
+            "n": false,
+            "nf": false,
+            "cl": false,
+            "cx": false,
+            "cc": [
+                {
+                    "v": "0",
+                    "op": "",
+                    "m": "sum",
+                    "up": true,
+                    "open": true
+                }
+            ],
+            "f": "",
+            "s": 0,
+            "col": "",
+            "bg": "",
+            "img": "",
+            "iw": 0,
+            "ix": 0,
+            "iy": 0,
+            "ip": "below"
+        },
+        {
+            "t": "Шиномонтаж",
+            "h": true,
+            "l": 2,
+            "c": false,
+            "n": false,
+            "nf": false,
+            "cl": false,
+            "cx": false,
+            "cc": [
+                {
+                    "v": "0",
+                    "op": "",
+                    "m": "sum",
+                    "up": true,
+                    "open": true
+                }
+            ],
+            "f": "",
+            "s": 0,
+            "col": "",
+            "bg": "",
+            "img": "",
+            "iw": 0,
+            "ix": 0,
+            "iy": 0,
+            "ip": "below"
+        },
+        {
+            "t": "Запись на шиномонтаж",
+            "h": true,
+            "l": 3,
+            "c": false,
+            "n": false,
+            "nf": false,
+            "cl": false,
+            "cx": false,
+            "cc": [
+                {
+                    "v": "0",
+                    "op": "",
+                    "m": "sum",
+                    "up": true,
+                    "open": true
+                }
+            ],
+            "f": "",
+            "s": 0,
+            "col": "",
+            "bg": "",
+            "img": "",
+            "iw": 0,
+            "ix": 0,
+            "iy": 0,
+            "ip": "below"
+        },
+        {
+            "t": "Аренда инструмента",
+            "h": true,
+            "l": 2,
+            "c": false,
+            "n": false,
+            "nf": false,
+            "cl": false,
+            "cx": false,
+            "cc": [
+                {
+                    "v": "0",
+                    "op": "",
+                    "m": "sum",
+                    "up": true,
+                    "open": true
+                }
+            ],
+            "f": "",
+            "s": 0,
+            "col": "",
+            "bg": "",
+            "img": "",
+            "iw": 0,
+            "ix": 0,
+            "iy": 0,
+            "ip": "below"
+        },
+        {
+            "t": "Чат на сайте",
+            "h": true,
+            "l": 1,
+            "c": false,
+            "n": false,
+            "nf": false,
+            "cl": false,
+            "cx": false,
+            "cc": [
+                {
+                    "v": "0",
+                    "op": "",
+                    "m": "sum",
+                    "up": true,
+                    "open": true
+                }
+            ],
+            "f": "",
+            "s": 0,
+            "col": "",
+            "bg": "",
+            "img": "",
+            "iw": 0,
+            "ix": 0,
+            "iy": 0,
+            "ip": "below"
+        },
+        {
+            "t": "<b>Для пользователя<\/b>",
+            "h": true,
+            "l": 0,
+            "c": false,
+            "n": false,
+            "nf": false,
+            "cl": false,
+            "cx": false,
+            "cc": [
+                {
+                    "v": "0",
+                    "op": "",
+                    "m": "sum",
+                    "up": true,
+                    "open": true
+                }
+            ],
+            "f": "",
+            "s": 0,
+            "col": "",
+            "bg": "#e2ff0a",
+            "img": "",
+            "iw": 0,
+            "ix": 0,
+            "iy": 0,
+            "ip": "below"
+        },
+        {
+            "t": "Шиномонтаж",
+            "h": true,
+            "l": 1,
+            "c": false,
+            "n": false,
+            "nf": false,
+            "cl": false,
+            "cx": false,
+            "cc": [
+                {
+                    "v": "0",
+                    "op": "",
+                    "m": "sum",
+                    "up": true,
+                    "open": true
+                }
+            ],
+            "f": "",
+            "s": 0,
+            "col": "",
+            "bg": "",
+            "img": "",
+            "iw": 0,
+            "ix": 0,
+            "iy": 0,
+            "ip": "below"
+        },
+        {
+            "t": "Записаться на шиномонтаж",
+            "h": true,
+            "l": 2,
+            "c": false,
+            "n": false,
+            "nf": false,
+            "cl": false,
+            "cx": false,
+            "cc": [
+                {
+                    "v": "0",
+                    "op": "",
+                    "m": "sum",
+                    "up": true,
+                    "open": true
+                }
+            ],
+            "f": "",
+            "s": 0,
+            "col": "",
+            "bg": "",
+            "img": "",
+            "iw": 0,
+            "ix": 0,
+            "iy": 0,
+            "ip": "below"
+        },
+        {
+            "t": "Выбор времени для записи. Открыть календарь и время",
+            "h": true,
+            "l": 3,
+            "c": false,
+            "n": false,
+            "nf": false,
+            "cl": false,
+            "cx": false,
+            "cc": [
+                {
+                    "v": "0",
+                    "op": "",
+                    "m": "sum",
+                    "up": true,
+                    "open": true
+                }
+            ],
+            "f": "",
+            "s": 0,
+            "col": "",
+            "bg": "",
+            "img": "",
+            "iw": 0,
+            "ix": 0,
+            "iy": 0,
+            "ip": "below"
+        },
+        {
+            "t": "Выбор услуги",
+            "h": true,
+            "l": 3,
+            "c": false,
+            "n": false,
+            "nf": false,
+            "cl": false,
+            "cx": false,
+            "cc": [
+                {
+                    "v": "0",
+                    "op": "",
+                    "m": "sum",
+                    "up": true,
+                    "open": true
+                }
+            ],
+            "f": "",
+            "s": 0,
+            "col": "",
+            "bg": "",
+            "img": "",
+            "iw": 0,
+            "ix": 0,
+            "iy": 0,
+            "ip": "below"
+        },
+        {
+            "t": "Выбор автомобиля из выпадающего списка",
+            "h": true,
+            "l": 3,
+            "c": true,
+            "n": false,
+            "nf": false,
+            "cl": false,
+            "cx": false,
+            "cc": [
+                {
+                    "v": "0",
+                    "op": "",
+                    "m": "sum",
+                    "up": true,
+                    "open": true
+                }
+            ],
+            "f": "",
+            "s": 0,
+            "col": "",
+            "bg": "",
+            "img": "",
+            "iw": 0,
+            "ix": 0,
+            "iy": 0,
+            "ip": "below"
+        },
+        {
+            "t": "Добавить новый автомобиль",
+            "h": true,
+            "l": 4,
+            "c": false,
+            "n": false,
+            "nf": false,
+            "cl": false,
+            "cx": false,
+            "cc": [
+                {
+                    "v": "0",
+                    "op": "",
+                    "m": "sum",
+                    "up": true,
+                    "open": true
+                }
+            ],
+            "f": "",
+            "s": 0,
+            "col": "",
+            "bg": "",
+            "img": "",
+            "iw": 0,
+            "ix": 0,
+            "iy": 0,
+            "ip": "below"
+        },
+        {
+            "t": "История посещений",
+            "h": true,
+            "l": 2,
+            "c": true,
+            "n": false,
+            "nf": false,
+            "cl": false,
+            "cx": false,
+            "cc": [
+                {
+                    "v": "0",
+                    "op": "",
+                    "m": "sum",
+                    "up": true,
+                    "open": true
+                }
+            ],
+            "f": "",
+            "s": 0,
+            "col": "",
+            "bg": "",
+            "img": "",
+            "iw": 0,
+            "ix": 0,
+            "iy": 0,
+            "ip": "below"
+        },
+        {
+            "t": "Дата",
+            "h": true,
+            "l": 3,
+            "c": false,
+            "n": false,
+            "nf": false,
+            "cl": false,
+            "cx": false,
+            "cc": [
+                {
+                    "v": "0",
+                    "op": "",
+                    "m": "sum",
+                    "up": true,
+                    "open": true
+                }
+            ],
+            "f": "",
+            "s": 0,
+            "col": "",
+            "bg": "",
+            "img": "",
+            "iw": 0,
+            "ix": 0,
+            "iy": 0,
+            "ip": "below"
+        },
+        {
+            "t": "Время",
+            "h": true,
+            "l": 3,
+            "c": false,
+            "n": false,
+            "nf": false,
+            "cl": false,
+            "cx": false,
+            "cc": [
+                {
+                    "v": "0",
+                    "op": "",
+                    "m": "sum",
+                    "up": true,
+                    "open": true
+                }
+            ],
+            "f": "",
+            "s": 0,
+            "col": "",
+            "bg": "",
+            "img": "",
+            "iw": 0,
+            "ix": 0,
+            "iy": 0,
+            "ip": "below"
+        },
+        {
+            "t": "Сумма",
+            "h": true,
+            "l": 3,
+            "c": false,
+            "n": false,
+            "nf": false,
+            "cl": false,
+            "cx": false,
+            "cc": [
+                {
+                    "v": "0",
+                    "op": "",
+                    "m": "sum",
+                    "up": true,
+                    "open": true
+                }
+            ],
+            "f": "",
+            "s": 0,
+            "col": "",
+            "bg": "",
+            "img": "",
+            "iw": 0,
+            "ix": 0,
+            "iy": 0,
+            "ip": "below"
+        },
+        {
+            "t": "Тип операции",
+            "h": true,
+            "l": 3,
+            "c": false,
+            "n": false,
+            "nf": false,
+            "cl": false,
+            "cx": false,
+            "cc": [
+                {
+                    "v": "0",
+                    "op": "",
+                    "m": "sum",
+                    "up": true,
+                    "open": true
+                }
+            ],
+            "f": "",
+            "s": 0,
+            "col": "",
+            "bg": "",
+            "img": "",
+            "iw": 0,
+            "ix": 0,
+            "iy": 0,
+            "ip": "below"
+        },
+        {
+            "t": "Аренда инструмента",
+            "h": true,
+            "l": 1,
+            "c": true,
+            "n": false,
+            "nf": false,
+            "cl": false,
+            "cx": false,
+            "cc": [
+                {
+                    "v": "0",
+                    "op": "",
+                    "m": "sum",
+                    "up": true,
+                    "open": true
+                }
+            ],
+            "f": "",
+            "s": 0,
+            "col": "",
+            "bg": "",
+            "img": "",
+            "iw": 0,
+            "ix": 0,
+            "iy": 0,
+            "ip": "below"
+        },
+        {
+            "t": "Список инструмента",
+            "h": true,
+            "l": 2,
+            "c": false,
+            "n": false,
+            "nf": false,
+            "cl": false,
+            "cx": false,
+            "cc": [
+                {
+                    "v": "0",
+                    "op": "",
+                    "m": "sum",
+                    "up": true,
+                    "open": true
+                }
+            ],
+            "f": "",
+            "s": 0,
+            "col": "",
+            "bg": "",
+            "img": "",
+            "iw": 0,
+            "ix": 0,
+            "iy": 0,
+            "ip": "below"
+        },
+        {
+            "t": "Мои автомобили",
+            "h": true,
+            "l": 1,
+            "c": true,
+            "n": false,
+            "nf": false,
+            "cl": false,
+            "cx": false,
+            "cc": [
+                {
+                    "v": "0",
+                    "op": "",
+                    "m": "sum",
+                    "up": true,
+                    "open": true
+                }
+            ],
+            "f": "",
+            "s": 0,
+            "col": "",
+            "bg": "",
+            "img": "",
+            "iw": 0,
+            "ix": 0,
+            "iy": 0,
+            "ip": "below"
+        },
+        {
+            "t": "Добавить автомобиль",
+            "h": true,
+            "l": 2,
+            "c": false,
+            "n": false,
+            "nf": false,
+            "cl": false,
+            "cx": false,
+            "cc": [
+                {
+                    "v": "0",
+                    "op": "",
+                    "m": "sum",
+                    "up": true,
+                    "open": true
+                }
+            ],
+            "f": "",
+            "s": 0,
+            "col": "",
+            "bg": "",
+            "img": "",
+            "iw": 0,
+            "ix": 0,
+            "iy": 0,
+            "ip": "below"
+        },
+        {
+            "t": "Мои автомобили. Список.",
+            "h": true,
+            "l": 2,
+            "c": false,
+            "n": false,
+            "nf": false,
+            "cl": false,
+            "cx": false,
+            "cc": [
+                {
+                    "v": "0",
+                    "op": "",
+                    "m": "sum",
+                    "up": true,
+                    "open": true
+                }
+            ],
+            "f": "",
+            "s": 0,
+            "col": "",
+            "bg": "",
+            "img": "",
+            "iw": 0,
+            "ix": 0,
+            "iy": 0,
+            "ip": "below"
+        },
+        {
+            "t": "Марка автомобиля",
+            "h": true,
+            "l": 3,
+            "c": false,
+            "n": false,
+            "nf": false,
+            "cl": false,
+            "cx": false,
+            "cc": [
+                {
+                    "v": "0",
+                    "op": "",
+                    "m": "sum",
+                    "up": true,
+                    "open": true
+                }
+            ],
+            "f": "",
+            "s": 0,
+            "col": "",
+            "bg": "",
+            "img": "",
+            "iw": 0,
+            "ix": 0,
+            "iy": 0,
+            "ip": "below"
+        },
+        {
+            "t": "Год выпуска",
+            "h": true,
+            "l": 3,
+            "c": false,
+            "n": false,
+            "nf": false,
+            "cl": false,
+            "cx": false,
+            "cc": [
+                {
+                    "v": "0",
+                    "op": "",
+                    "m": "sum",
+                    "up": true,
+                    "open": true
+                }
+            ],
+            "f": "",
+            "s": 0,
+            "col": "",
+            "bg": "",
+            "img": "",
+            "iw": 0,
+            "ix": 0,
+            "iy": 0,
+            "ip": "below"
+        },
+        {
+            "t": "Радиус колес",
+            "h": true,
+            "l": 3,
+            "c": false,
+            "n": false,
+            "nf": false,
+            "cl": false,
+            "cx": false,
+            "cc": [
+                {
+                    "v": "0",
+                    "op": "",
+                    "m": "sum",
+                    "up": true,
+                    "open": true
+                }
+            ],
+            "f": "",
+            "s": 0,
+            "col": "",
+            "bg": "",
+            "img": "",
+            "iw": 0,
+            "ix": 0,
+            "iy": 0,
+            "ip": "below"
+        },
+        {
+            "t": "",
+            "h": true,
+            "l": 3,
+            "c": false,
+            "n": false,
+            "nf": false,
+            "cl": false,
+            "cx": false,
+            "cc": [
+                {
+                    "v": "0",
+                    "op": "",
+                    "m": "sum",
+                    "up": true,
+                    "open": true
+                }
+            ],
+            "f": "",
+            "s": 0,
+            "col": "",
+            "bg": "",
+            "img": "",
+            "iw": 0,
+            "ix": 0,
+            "iy": 0,
+            "ip": "below"
+        },
+        {
+            "t": "Написать Админу",
+            "h": true,
+            "l": 1,
+            "c": false,
+            "n": false,
+            "nf": false,
+            "cl": false,
+            "cx": false,
+            "cc": [
+                {
+                    "v": "0",
+                    "op": "",
+                    "m": "sum",
+                    "up": true,
+                    "open": true
+                }
+            ],
+            "f": "",
+            "s": 0,
+            "col": "",
+            "bg": "",
+            "img": "",
+            "iw": 0,
+            "ix": 0,
+            "iy": 0,
+            "ip": "below"
+        },
+        {
+            "t": "Открыть чат на сайте",
+            "h": true,
+            "l": 2,
+            "c": false,
+            "n": false,
+            "nf": false,
+            "cl": false,
+            "cx": false,
+            "cc": [
+                {
+                    "v": "0",
+                    "op": "",
+                    "m": "sum",
+                    "up": true,
+                    "open": true
+                }
+            ],
+            "f": "",
+            "s": 0,
+            "col": "",
+            "bg": "",
+            "img": "",
+            "iw": 0,
+            "ix": 0,
+            "iy": 0,
+            "ip": "below"
+        },
+        {
+            "t": "<b>Главная<\/b>",
+            "h": true,
+            "l": 0,
+            "c": true,
+            "n": false,
+            "nf": false,
+            "cl": false,
+            "cx": false,
+            "cc": [
+                {
+                    "v": "0",
+                    "op": "",
+                    "m": "sum",
+                    "up": true,
+                    "open": true
+                }
+            ],
+            "f": "",
+            "s": 0,
+            "col": "",
+            "bg": "",
+            "img": "",
+            "iw": 0,
+            "ix": 0,
+            "iy": 0,
+            "ip": "below"
+        },
+        {
+            "t": "Перечень услуг шиномонтажки",
+            "h": true,
+            "l": 1,
+            "c": false,
+            "n": false,
+            "nf": false,
+            "cl": false,
+            "cx": false,
+            "cc": [
+                {
+                    "v": "0",
+                    "op": "",
+                    "m": "sum",
+                    "up": true,
+                    "open": true
+                }
+            ],
+            "f": "",
+            "s": 0,
+            "col": "",
+            "bg": "",
+            "img": "",
+            "iw": 0,
+            "ix": 0,
+            "iy": 0,
+            "ip": "below"
+        },
+        {
+            "t": "Перечень инструмента для аренды",
+            "h": true,
+            "l": 1,
+            "c": false,
+            "n": false,
+            "nf": false,
+            "cl": false,
+            "cx": false,
+            "cc": [
+                {
+                    "v": "0",
+                    "op": "",
+                    "m": "sum",
+                    "up": true,
+                    "open": true
+                }
+            ],
+            "f": "",
+            "s": 0,
+            "col": "",
+            "bg": "",
+            "img": "",
+            "iw": 0,
+            "ix": 0,
+            "iy": 0,
+            "ip": "below"
+        },
+        {
+            "t": "Вход на сайт",
+            "h": true,
+            "l": 1,
+            "c": true,
+            "n": false,
+            "nf": false,
+            "cl": false,
+            "cx": false,
+            "cc": [
+                {
+                    "v": "0",
+                    "op": "",
+                    "m": "sum",
+                    "up": true,
+                    "open": true
+                }
+            ],
+            "f": "",
+            "s": 0,
+            "col": "",
+            "bg": "",
+            "img": "",
+            "iw": 0,
+            "ix": 0,
+            "iy": 0,
+            "ip": "below"
+        },
+        {
+            "t": "Регистрация на сайте",
+            "h": true,
+            "l": 2,
+            "c": false,
+            "n": false,
+            "nf": false,
+            "cl": false,
+            "cx": false,
+            "cc": [
+                {
+                    "v": "0",
+                    "op": "",
+                    "m": "sum",
+                    "up": true,
+                    "open": true
+                }
+            ],
+            "f": "",
+            "s": 0,
+            "col": "",
+            "bg": "",
+            "img": "",
+            "iw": 0,
+            "ix": 0,
+            "iy": 0,
+            "ip": "below"
+        },
+        {
+            "t": "Страница ввода ПИН кода",
+            "h": true,
+            "l": 2,
+            "c": false,
+            "n": false,
+            "nf": false,
+            "cl": false,
+            "cx": false,
+            "cc": [
+                {
+                    "v": "0",
+                    "op": "",
+                    "m": "sum",
+                    "up": true,
+                    "open": true
+                }
+            ],
+            "f": "",
+            "s": 0,
+            "col": "",
+            "bg": "",
+            "img": "",
+            "iw": 0,
+            "ix": 0,
+            "iy": 0,
+            "ip": "below"
+        },
+        {
+            "t": "<b>Про фирму<\/b>",
+            "h": true,
+            "l": 0,
+            "c": true,
+            "n": false,
+            "nf": false,
+            "cl": false,
+            "cx": false,
+            "cc": [
+                {
+                    "v": "0",
+                    "op": "",
+                    "m": "sum",
+                    "up": true,
+                    "open": true
+                }
+            ],
+            "f": "",
+            "s": 0,
+            "col": "",
+            "bg": "",
+            "img": "",
+            "iw": 0,
+            "ix": 0,
+            "iy": 0,
+            "ip": "below"
+        },
+        {
+            "t": "Логотип",
+            "h": true,
+            "l": 1,
+            "c": false,
+            "n": false,
+            "nf": false,
+            "cl": false,
+            "cx": false,
+            "cc": [
+                {
+                    "v": "0",
+                    "op": "",
+                    "m": "sum",
+                    "up": true,
+                    "open": true
+                }
+            ],
+            "f": "",
+            "s": 0,
+            "col": "",
+            "bg": "",
+            "img": "",
+            "iw": 0,
+            "ix": 0,
+            "iy": 0,
+            "ip": "below"
+        },
+        {
+            "t": "Название",
+            "h": true,
+            "l": 1,
+            "c": false,
+            "n": false,
+            "nf": false,
+            "cl": false,
+            "cx": false,
+            "cc": [
+                {
+                    "v": "0",
+                    "op": "",
+                    "m": "sum",
+                    "up": true,
+                    "open": true
+                }
+            ],
+            "f": "",
+            "s": 0,
+            "col": "",
+            "bg": "",
+            "img": "",
+            "iw": 0,
+            "ix": 0,
+            "iy": 0,
+            "ip": "below"
+        },
+        {
+            "t": "Слоган",
+            "h": true,
+            "l": 1,
+            "c": false,
+            "n": false,
+            "nf": false,
+            "cl": false,
+            "cx": false,
+            "cc": [
+                {
+                    "v": "0",
+                    "op": "",
+                    "m": "sum",
+                    "up": true,
+                    "open": true
+                }
+            ],
+            "f": "",
+            "s": 0,
+            "col": "",
+            "bg": "",
+            "img": "",
+            "iw": 0,
+            "ix": 0,
+            "iy": 0,
+            "ip": "below"
+        },
+        {
+            "t": "Описание ",
+            "h": true,
+            "l": 1,
+            "c": false,
+            "n": false,
+            "nf": false,
+            "cl": false,
+            "cx": false,
+            "cc": [
+                {
+                    "v": "0",
+                    "op": "",
+                    "m": "sum",
+                    "up": true,
+                    "open": true
+                }
+            ],
+            "f": "",
+            "s": 0,
+            "col": "",
+            "bg": "",
+            "img": "",
+            "iw": 0,
+            "ix": 0,
+            "iy": 0,
+            "ip": "below"
+        },
+        {
+            "t": "Контакты",
+            "h": true,
+            "l": 1,
+            "c": false,
+            "n": false,
+            "nf": false,
+            "cl": false,
+            "cx": false,
+            "cc": [
+                {
+                    "v": "0",
+                    "op": "",
+                    "m": "sum",
+                    "up": true,
+                    "open": true
+                }
+            ],
+            "f": "",
+            "s": 0,
+            "col": "",
+            "bg": "",
+            "img": "",
+            "iw": 0,
+            "ix": 0,
+            "iy": 0,
+            "ip": "below"
+        },
+        {
+            "t": "Пример",
+            "h": true,
+            "l": 0,
+            "c": false,
+            "n": false,
+            "nf": false,
+            "cl": false,
+            "cx": false,
+            "cc": [],
+            "f": "",
+            "s": 0,
+            "col": "",
+            "bg": "",
+            "img": "",
+            "iw": 0,
+            "ix": 0,
+            "iy": 0,
+            "ip": "below"
+        },
+        {
+            "t": "Подпункт",
+            "h": true,
+            "l": 1,
+            "c": false,
+            "n": false,
+            "nf": false,
+            "cl": false,
+            "cx": false,
+            "cc": [],
+            "f": "",
+            "s": 0,
+            "col": "",
+            "bg": "",
+            "img": "",
+            "iw": 0,
+            "ix": 0,
+            "iy": 0,
+            "ip": "below"
+        }
+    ],
+    "owner": 2
+}

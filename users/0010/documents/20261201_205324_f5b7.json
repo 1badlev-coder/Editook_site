@@ -1,0 +1,233 @@
+{
+    "title": "Привет!",
+    "cat": "",
+    "rev": 2,
+    "updated": 1796147753,
+    "items": [
+        {
+            "t": "Привет и что в него входит",
+            "h": true,
+            "l": 0,
+            "c": true,
+            "n": false,
+            "nf": false,
+            "cl": false,
+            "cx": false,
+            "cc": [
+                {
+                    "v": "0",
+                    "op": "",
+                    "m": "sum",
+                    "up": true,
+                    "open": true
+                }
+            ],
+            "f": "",
+            "s": 0,
+            "col": "",
+            "bg": "#16a34a",
+            "img": "",
+            "iw": 0,
+            "ix": 0,
+            "iy": 0,
+            "ip": "below"
+        },
+        {
+            "t": "Приветствие",
+            "h": true,
+            "l": 1,
+            "c": true,
+            "n": false,
+            "nf": false,
+            "cl": false,
+            "cx": false,
+            "cc": [
+                {
+                    "v": "0",
+                    "op": "",
+                    "m": "sum",
+                    "up": true,
+                    "open": true
+                }
+            ],
+            "f": "",
+            "s": 0,
+            "col": "",
+            "bg": "",
+            "img": "",
+            "iw": 0,
+            "ix": 0,
+            "iy": 0,
+            "ip": "below"
+        },
+        {
+            "t": "Доброжелательное",
+            "h": true,
+            "l": 2,
+            "c": false,
+            "n": false,
+            "nf": false,
+            "cl": false,
+            "cx": false,
+            "cc": [
+                {
+                    "v": "0",
+                    "op": "",
+                    "m": "sum",
+                    "up": true,
+                    "open": true
+                }
+            ],
+            "f": "",
+            "s": 0,
+            "col": "",
+            "bg": "",
+            "img": "",
+            "iw": 0,
+            "ix": 0,
+            "iy": 0,
+            "ip": "below"
+        },
+        {
+            "t": "Улыбаемся",
+            "h": true,
+            "l": 1,
+            "c": false,
+            "n": false,
+            "nf": false,
+            "cl": false,
+            "cx": false,
+            "cc": [
+                {
+                    "v": "0",
+                    "op": "",
+                    "m": "sum",
+                    "up": true,
+                    "open": true
+                }
+            ],
+            "f": "",
+            "s": 0,
+            "col": "",
+            "bg": "",
+            "img": "",
+            "iw": 0,
+            "ix": 0,
+            "iy": 0,
+            "ip": "below"
+        },
+        {
+            "t": "Машем",
+            "h": true,
+            "l": 1,
+            "c": false,
+            "n": false,
+            "nf": false,
+            "cl": false,
+            "cx": false,
+            "cc": [
+                {
+                    "v": "0",
+                    "op": "",
+                    "m": "sum",
+                    "up": true,
+                    "open": true
+                }
+            ],
+            "f": "",
+            "s": 0,
+            "col": "",
+            "bg": "",
+            "img": "",
+            "iw": 0,
+            "ix": 0,
+            "iy": 0,
+            "ip": "below"
+        },
+        {
+            "t": "Все что в него не входит",
+            "h": true,
+            "l": 0,
+            "c": true,
+            "n": false,
+            "nf": false,
+            "cl": false,
+            "cx": true,
+            "cc": [
+                {
+                    "v": "2100",
+                    "op": "",
+                    "m": "sum",
+                    "up": true,
+                    "open": true
+                }
+            ],
+            "f": "",
+            "s": 0,
+            "col": "",
+            "bg": "#dc2626",
+            "img": "",
+            "iw": 0,
+            "ix": 0,
+            "iy": 0,
+            "ip": "below"
+        },
+        {
+            "t": "Злая ухмылка",
+            "h": true,
+            "l": 1,
+            "c": false,
+            "n": false,
+            "nf": false,
+            "cl": false,
+            "cx": true,
+            "cc": [
+                {
+                    "v": "100",
+                    "op": "",
+                    "m": "custom",
+                    "up": true,
+                    "open": true
+                }
+            ],
+            "f": "",
+            "s": 0,
+            "col": "",
+            "bg": "",
+            "img": "",
+            "iw": 0,
+            "ix": 0,
+            "iy": 0,
+            "ip": "below"
+        },
+        {
+            "t": "Злордный и коварный смех. ",
+            "h": true,
+            "l": 1,
+            "c": false,
+            "n": false,
+            "nf": false,
+            "cl": false,
+            "cx": true,
+            "cc": [
+                {
+                    "v": "2000",
+                    "op": "",
+                    "m": "custom",
+                    "up": true,
+                    "open": true
+                }
+            ],
+            "f": "",
+            "s": 0,
+            "col": "",
+            "bg": "",
+            "img": "",
+            "iw": 0,
+            "ix": 0,
+            "iy": 0,
+            "ip": "below"
+        }
+    ],
+    "owner": 10
+}

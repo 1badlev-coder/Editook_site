@@ -1,0 +1,130 @@
+{
+    "next": 11,
+    "list": [
+        {
+            "id": 1,
+            "nick": "admin",
+            "email": "admin@kent-ok.site",
+            "hash": "$2y$10$bvWfVnAfZrSQdieuapOMgOdbH.KILgwQ8cG8fMda7swSDNsG9lXaa",
+            "enc": "bj2bQClhEhcR0n9cx+oLwKmyb6CLFNuHwPsx6G5OfeY=",
+            "pin": "$2y$10$zhqtdH8v1bXVNEmTaa.KEOqfNNmZlUkfdf032zE1LZByMIljnCUdW",
+            "role": "admin",
+            "off": false,
+            "created": 1791542723,
+            "pinOn": true,
+            "pinEnc": "v4yfWAJ\/MpJFuNXD0pPIQKQx5w4ZVIzrEV80AzE+tes="
+        },
+        {
+            "id": 2,
+            "nick": "one",
+            "email": "editor@kent-ok.site",
+            "hash": "$2y$10$SVPE57Ea\/t0NYxZcgWx9SuQDq2z8n2XnzI.O4mq1TnbEFZoGTt99q",
+            "enc": "I1XRV+2eQpqh\/7i9N40m+aFTcWcbHXNZoH134ZtHe40=",
+            "pin": "$2y$10$eCnELQQeAEovmwviOp2A2OdbpJc8.sgHw.FqhA3205c7Je8jMcQ8m",
+            "role": "admin",
+            "off": false,
+            "created": 1791542723,
+            "pinOn": true,
+            "pinEnc": "LLMVWMF7IzFlGBR24zD+TgQe5uqKcZh\/+94Gony9Fak="
+        },
+        {
+            "id": 3,
+            "nick": "two",
+            "email": "two@kent-ok.site",
+            "hash": "$2y$10$uWCDuSpoA..ndRxhpLhTcuYMqDceTp5.Q\/OgI5ilwIV4TuEHJp3jK",
+            "enc": "9UChcIUsq5ybJFIbrFP2lnjs2XS+oqE0DYe5AQsa5g0=",
+            "pin": "$2y$10$2l2XL.Mv0yrV1n8ZBZCi0O9zfKa0YSGdclCgbW1nnBLcuprRMy.dO",
+            "pinOn": false,
+            "role": "user",
+            "off": false,
+            "created": 1791748729
+        },
+        {
+            "id": 4,
+            "nick": "three",
+            "email": "three@kent-ok.site",
+            "hash": "$2y$10$3SlrCRcwRUH5Ly8vA1Xl3eb2C4WUHYoFs0qFhtmDf\/GoH7YdS3o4S",
+            "enc": "6L+\/\/HAcJ2DaEboiUV9rGGXqTmvzYqoAhFRz0wKC2\/c=",
+            "pin": "$2y$10$zRi9\/btUjhcndukEHnMQZO3gL.XTOR5tMgHmCqf7CIImkF66RmT9O",
+            "pinOn": true,
+            "role": "user",
+            "off": false,
+            "created": 1791749869
+        },
+        {
+            "id": 5,
+            "nick": "four",
+            "email": "four@kent-ok.site",
+            "hash": "$2y$10$wnI8j2n3pyhtJc0b6gF0ieUi6YD8sZO44BbUrSgSFaqZKYGu5P5JS",
+            "enc": "qp3jRJWP9Q8+qLtPe2Rs7Yg+\/8NeamnfYK8fiQMEFA4=",
+            "pin": "$2y$10$zGM.88DGnLXPPl\/4iunBye.KvZ5zdqqLLHKuiUG3kzcbw2qmI8tdC",
+            "pinOn": true,
+            "role": "user",
+            "off": false,
+            "created": 1791796036
+        },
+        {
+            "id": 6,
+            "nick": "Lera",
+            "email": "1@1.ru",
+            "hash": "$2y$10$o0pqyDg49ZpJh3kVb4mSF.OYRr2pkjwMqP.z6.hKh4pRFjlshJxFa",
+            "enc": "Wk8Mp3j5Ocye0ru\/bxBE2OaDgxVp9kumd++31v8ML+I=",
+            "pin": "$2y$10$4dB7swBWlU9fUumK82K61.th\/t0yN7OEyDSLal.jNCPXNtiGMYaNy",
+            "pinOn": true,
+            "role": "user",
+            "off": false,
+            "created": 1792000443
+        },
+        {
+            "id": 7,
+            "nick": "guidechk15",
+            "email": "guidechk15@test.local",
+            "hash": "$2y$10$CStYCdxdiHaxMvQBSIvZ4u.ARVAJhl.zQZp7r0N4wR4MfLtObDUci",
+            "enc": "NMPthtZi9nfT39LbFaxTXNnJWcX1mZ4LImHpNME0GSE=",
+            "pin": "$2y$10$HGrrRzCGccoYNja\/\/FmP1uga5L09VQHdymHPjPS\/L75LwdrKYItPO",
+            "pinOn": false,
+            "role": "user",
+            "off": false,
+            "created": 1792054320
+        },
+        {
+            "id": 8,
+            "nick": "Lera love",
+            "email": "belous@kent-ok.site",
+            "hash": "$2y$10$Kp0Nocrc49\/vCdf0x4IwXeyd1hJPl8bULFo0VnNa7ux12sLFD6JaO",
+            "enc": "PbQ0pOkjYSmqbrZaz\/yvXubl74iW4viKRENNnUjeqEQ=",
+            "pin": "$2y$10$pP1uTakRQwA6i4CyjOEh.OAgeqNdy6YjNidFjtxn0w31gqL9mXB7u",
+            "pinOn": true,
+            "role": "user",
+            "off": false,
+            "created": 1792241936,
+            "pinEnc": "iZRE3Mmatxi6ZOoc4nRelzgSpLFb7U8ZyzIJHDj\/P+c="
+        },
+        {
+            "id": 9,
+            "nick": "user",
+            "email": "user@kent-ok.site",
+            "hash": "$2y$10$GTLhjminWX2Espo8xlnPDObA533Sc\/XeOQf1874JwXrZS0Forr1LO",
+            "enc": "yAuv0hBdaJRoaBrpVWpxpD5vjTAV+moiguO0grY3AM0=",
+            "pin": "$2y$10$8KI.WFFSLfFCGOUo3hfh7ueUaQQewh3EOJSY8WF4wkucJXfoMHnAS",
+            "pinOn": true,
+            "role": "user",
+            "off": false,
+            "created": 1793306354,
+            "pinEnc": "HF\/E5YZRuCMC+czej0mzgyGij\/zFwVJgqpRQrnADzmE="
+        },
+        {
+            "id": 10,
+            "nick": "Kent",
+            "email": "kent@kent-ok.site",
+            "hash": "$2y$10$KqH8k3xeUZyCjwv2t.2Ex.pWYke8vbI4qglwb.fZ10VGRtOqV8AEC",
+            "enc": "lzxkN+xdbRJi2rplB3DPfO0eue7JwTmgrtJevlaRTqU=",
+            "pin": "$2y$10$p4vSmPQvCAOozirY31uhLO5ngEtAvoZOVDm8womHJ9qeB0ImIkOb6",
+            "pinOn": true,
+            "role": "user",
+            "off": false,
+            "created": 1796147498,
+            "pinEnc": "Ypd38JOMMk5sD\/WSD3gP6X+rY+9wtUV\/gZc7kNPOSL0="
+        }
+    ]
+}

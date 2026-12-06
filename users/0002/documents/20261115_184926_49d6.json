@@ -1,0 +1,883 @@
+{
+    "title": "Давление",
+    "cat": "cmwj3c3w4",
+    "rev": 36,
+    "updated": 1795181338,
+    "items": [
+        {
+            "t": "Ее давление",
+            "h": true,
+            "l": 0,
+            "c": false,
+            "n": true,
+            "nf": false,
+            "cl": false,
+            "cx": false,
+            "cc": [
+                {
+                    "v": "0",
+                    "op": "",
+                    "m": "sum",
+                    "up": true,
+                    "open": true
+                }
+            ],
+            "f": "",
+            "s": 0,
+            "col": "",
+            "bg": "#ea580c",
+            "img": "",
+            "iw": 0,
+            "ix": 0,
+            "iy": 0,
+            "ip": "below"
+        },
+        {
+            "t": "15.11.26",
+            "h": true,
+            "l": 0,
+            "c": true,
+            "n": false,
+            "nf": false,
+            "cl": false,
+            "cx": false,
+            "cc": [
+                {
+                    "v": "0",
+                    "op": "",
+                    "m": "sum",
+                    "up": true,
+                    "open": true
+                }
+            ],
+            "f": "",
+            "s": 0,
+            "col": "",
+            "bg": "",
+            "img": "",
+            "iw": 0,
+            "ix": 0,
+            "iy": 0,
+            "ip": "below"
+        },
+        {
+            "t": "20:50 153\/114 76",
+            "h": true,
+            "l": 1,
+            "c": false,
+            "n": false,
+            "nf": false,
+            "cl": false,
+            "cx": false,
+            "cc": [
+                {
+                    "v": "0",
+                    "op": "",
+                    "m": "sum",
+                    "up": true,
+                    "open": true
+                }
+            ],
+            "f": "",
+            "s": 0,
+            "col": "",
+            "bg": "",
+            "img": "",
+            "iw": 0,
+            "ix": 0,
+            "iy": 0,
+            "ip": "below"
+        },
+        {
+            "t": "21:50 152\/110 79 ",
+            "h": true,
+            "l": 1,
+            "c": false,
+            "n": false,
+            "nf": false,
+            "cl": false,
+            "cx": false,
+            "cc": [
+                {
+                    "v": "0",
+                    "op": "",
+                    "m": "sum",
+                    "up": true,
+                    "open": true
+                }
+            ],
+            "f": "",
+            "s": 0,
+            "col": "",
+            "bg": "",
+            "img": "",
+            "iw": 0,
+            "ix": 0,
+            "iy": 0,
+            "ip": "below"
+        },
+        {
+            "t": "22:35 157\/111 75",
+            "h": true,
+            "l": 1,
+            "c": false,
+            "n": false,
+            "nf": false,
+            "cl": false,
+            "cx": false,
+            "cc": [
+                {
+                    "v": "0",
+                    "op": "",
+                    "m": "sum",
+                    "up": true,
+                    "open": true
+                }
+            ],
+            "f": "",
+            "s": 0,
+            "col": "",
+            "bg": "",
+            "img": "",
+            "iw": 0,
+            "ix": 0,
+            "iy": 0,
+            "ip": "below"
+        },
+        {
+            "t": "23:45 147\/100 70",
+            "h": true,
+            "l": 1,
+            "c": false,
+            "n": false,
+            "nf": false,
+            "cl": false,
+            "cx": false,
+            "cc": [
+                {
+                    "v": "0",
+                    "op": "",
+                    "m": "sum",
+                    "up": true,
+                    "open": true
+                }
+            ],
+            "f": "",
+            "s": 0,
+            "col": "",
+            "bg": "",
+            "img": "",
+            "iw": 0,
+            "ix": 0,
+            "iy": 0,
+            "ip": "below"
+        },
+        {
+            "t": "00:50 154\/110 74",
+            "h": true,
+            "l": 1,
+            "c": false,
+            "n": false,
+            "nf": false,
+            "cl": false,
+            "cx": false,
+            "cc": [
+                {
+                    "v": "0",
+                    "op": "",
+                    "m": "sum",
+                    "up": true,
+                    "open": true
+                }
+            ],
+            "f": "",
+            "s": 0,
+            "col": "",
+            "bg": "",
+            "img": "",
+            "iw": 0,
+            "ix": 0,
+            "iy": 0,
+            "ip": "below"
+        },
+        {
+            "t": "16.11. 26",
+            "h": true,
+            "l": 0,
+            "c": true,
+            "n": false,
+            "nf": false,
+            "cl": false,
+            "cx": false,
+            "cc": [
+                {
+                    "v": "0",
+                    "op": "",
+                    "m": "sum",
+                    "up": true,
+                    "open": true
+                }
+            ],
+            "f": "",
+            "s": 0,
+            "col": "",
+            "bg": "",
+            "img": "",
+            "iw": 0,
+            "ix": 0,
+            "iy": 0,
+            "ip": "below"
+        },
+        {
+            "t": "7:20 130\/103 66",
+            "h": true,
+            "l": 1,
+            "c": false,
+            "n": false,
+            "nf": false,
+            "cl": false,
+            "cx": false,
+            "cc": [
+                {
+                    "v": "0",
+                    "op": "",
+                    "m": "sum",
+                    "up": true,
+                    "open": true
+                }
+            ],
+            "f": "",
+            "s": 0,
+            "col": "",
+            "bg": "",
+            "img": "",
+            "iw": 0,
+            "ix": 0,
+            "iy": 0,
+            "ip": "below"
+        },
+        {
+            "t": "17.11.26",
+            "h": true,
+            "l": 0,
+            "c": true,
+            "n": false,
+            "nf": false,
+            "cl": false,
+            "cx": false,
+            "cc": [
+                {
+                    "v": "0",
+                    "op": "",
+                    "m": "sum",
+                    "up": true,
+                    "open": true
+                }
+            ],
+            "f": "",
+            "s": 0,
+            "col": "",
+            "bg": "",
+            "img": "",
+            "iw": 0,
+            "ix": 0,
+            "iy": 0,
+            "ip": "below"
+        },
+        {
+            "t": "23:30 139\/100 71",
+            "h": true,
+            "l": 1,
+            "c": false,
+            "n": false,
+            "nf": false,
+            "cl": false,
+            "cx": false,
+            "cc": [
+                {
+                    "v": "0",
+                    "op": "",
+                    "m": "sum",
+                    "up": true,
+                    "open": true
+                }
+            ],
+            "f": "",
+            "s": 0,
+            "col": "",
+            "bg": "",
+            "img": "",
+            "iw": 0,
+            "ix": 0,
+            "iy": 0,
+            "ip": "below"
+        },
+        {
+            "t": "18.11.26",
+            "h": true,
+            "l": 0,
+            "c": true,
+            "n": false,
+            "nf": false,
+            "cl": false,
+            "cx": false,
+            "cc": [
+                {
+                    "v": "0",
+                    "op": "",
+                    "m": "sum",
+                    "up": true,
+                    "open": true
+                }
+            ],
+            "f": "",
+            "s": 0,
+            "col": "",
+            "bg": "",
+            "img": "",
+            "iw": 0,
+            "ix": 0,
+            "iy": 0,
+            "ip": "below"
+        },
+        {
+            "t": "143\/103 83 18:00",
+            "h": true,
+            "l": 1,
+            "c": false,
+            "n": false,
+            "nf": false,
+            "cl": false,
+            "cx": false,
+            "cc": [
+                {
+                    "v": "0",
+                    "op": "",
+                    "m": "sum",
+                    "up": true,
+                    "open": true
+                }
+            ],
+            "f": "",
+            "s": 0,
+            "col": "",
+            "bg": "",
+            "img": "",
+            "iw": 0,
+            "ix": 0,
+            "iy": 0,
+            "ip": "below"
+        },
+        {
+            "t": "146\/102 84 19:15",
+            "h": true,
+            "l": 1,
+            "c": false,
+            "n": false,
+            "nf": false,
+            "cl": false,
+            "cx": false,
+            "cc": [
+                {
+                    "v": "0",
+                    "op": "",
+                    "m": "sum",
+                    "up": true,
+                    "open": true
+                }
+            ],
+            "f": "",
+            "s": 0,
+            "col": "",
+            "bg": "",
+            "img": "",
+            "iw": 0,
+            "ix": 0,
+            "iy": 0,
+            "ip": "below"
+        },
+        {
+            "t": "137\/99 80 19:22",
+            "h": true,
+            "l": 1,
+            "c": false,
+            "n": false,
+            "nf": false,
+            "cl": false,
+            "cx": false,
+            "cc": [
+                {
+                    "v": "0",
+                    "op": "",
+                    "m": "sum",
+                    "up": true,
+                    "open": true
+                }
+            ],
+            "f": "",
+            "s": 0,
+            "col": "",
+            "bg": "",
+            "img": "",
+            "iw": 0,
+            "ix": 0,
+            "iy": 0,
+            "ip": "below"
+        },
+        {
+            "t": "129\/95 73 23:40",
+            "h": true,
+            "l": 1,
+            "c": false,
+            "n": false,
+            "nf": false,
+            "cl": false,
+            "cx": false,
+            "cc": [
+                {
+                    "v": "0",
+                    "op": "",
+                    "m": "sum",
+                    "up": true,
+                    "open": true
+                }
+            ],
+            "f": "",
+            "s": 0,
+            "col": "",
+            "bg": "",
+            "img": "",
+            "iw": 0,
+            "ix": 0,
+            "iy": 0,
+            "ip": "below"
+        },
+        {
+            "t": "19.11.26",
+            "h": true,
+            "l": 0,
+            "c": true,
+            "n": false,
+            "nf": false,
+            "cl": false,
+            "cx": false,
+            "cc": [
+                {
+                    "v": "0",
+                    "op": "",
+                    "m": "sum",
+                    "up": true,
+                    "open": true
+                }
+            ],
+            "f": "",
+            "s": 0,
+            "col": "",
+            "bg": "",
+            "img": "",
+            "iw": 0,
+            "ix": 0,
+            "iy": 0,
+            "ip": "below"
+        },
+        {
+            "t": "136\/101 86 8:10",
+            "h": true,
+            "l": 1,
+            "c": false,
+            "n": false,
+            "nf": false,
+            "cl": false,
+            "cx": false,
+            "cc": [
+                {
+                    "v": "0",
+                    "op": "",
+                    "m": "sum",
+                    "up": true,
+                    "open": true
+                }
+            ],
+            "f": "",
+            "s": 0,
+            "col": "",
+            "bg": "",
+            "img": "",
+            "iw": 0,
+            "ix": 0,
+            "iy": 0,
+            "ip": "below"
+        },
+        {
+            "t": "131\/97 80 18:50",
+            "h": true,
+            "l": 1,
+            "c": false,
+            "n": false,
+            "nf": false,
+            "cl": false,
+            "cx": false,
+            "cc": [
+                {
+                    "v": "0",
+                    "op": "",
+                    "m": "sum",
+                    "up": true,
+                    "open": true
+                }
+            ],
+            "f": "",
+            "s": 0,
+            "col": "",
+            "bg": "",
+            "img": "",
+            "iw": 0,
+            "ix": 0,
+            "iy": 0,
+            "ip": "below"
+        },
+        {
+            "t": "128\/96 76 1:10",
+            "h": true,
+            "l": 1,
+            "c": false,
+            "n": false,
+            "nf": false,
+            "cl": false,
+            "cx": false,
+            "cc": [],
+            "f": "",
+            "s": 0,
+            "col": "",
+            "bg": "",
+            "img": "",
+            "iw": 0,
+            "ix": 0,
+            "iy": 0,
+            "ip": "below"
+        },
+        {
+            "t": "20.11.26",
+            "h": true,
+            "l": 0,
+            "c": false,
+            "n": false,
+            "nf": false,
+            "cl": false,
+            "cx": false,
+            "cc": [],
+            "f": "",
+            "s": 0,
+            "col": "",
+            "bg": "",
+            "img": "",
+            "iw": 0,
+            "ix": 0,
+            "iy": 0,
+            "ip": "below"
+        },
+        {
+            "t": "125\/90 63 18:30",
+            "h": true,
+            "l": 1,
+            "c": false,
+            "n": false,
+            "nf": false,
+            "cl": false,
+            "cx": false,
+            "cc": [],
+            "f": "",
+            "s": 0,
+            "col": "",
+            "bg": "",
+            "img": "",
+            "iw": 0,
+            "ix": 0,
+            "iy": 0,
+            "ip": "below"
+        },
+        {
+            "t": "Его давление",
+            "h": true,
+            "l": 0,
+            "c": false,
+            "n": true,
+            "nf": false,
+            "cl": false,
+            "cx": false,
+            "cc": [
+                {
+                    "v": "0",
+                    "op": "",
+                    "m": "sum",
+                    "up": true,
+                    "open": true
+                }
+            ],
+            "f": "",
+            "s": 0,
+            "col": "",
+            "bg": "#2563eb",
+            "img": "",
+            "iw": 0,
+            "ix": 0,
+            "iy": 0,
+            "ip": "below"
+        },
+        {
+            "t": "17.11.26",
+            "h": true,
+            "l": 0,
+            "c": true,
+            "n": false,
+            "nf": false,
+            "cl": false,
+            "cx": false,
+            "cc": [
+                {
+                    "v": "0",
+                    "op": "",
+                    "m": "sum",
+                    "up": true,
+                    "open": true
+                }
+            ],
+            "f": "",
+            "s": 0,
+            "col": "",
+            "bg": "",
+            "img": "",
+            "iw": 0,
+            "ix": 0,
+            "iy": 0,
+            "ip": "below"
+        },
+        {
+            "t": "137\/103 66 17:00",
+            "h": true,
+            "l": 1,
+            "c": false,
+            "n": false,
+            "nf": false,
+            "cl": false,
+            "cx": false,
+            "cc": [
+                {
+                    "v": "0",
+                    "op": "",
+                    "m": "sum",
+                    "up": true,
+                    "open": true
+                }
+            ],
+            "f": "",
+            "s": 0,
+            "col": "",
+            "bg": "",
+            "img": "",
+            "iw": 0,
+            "ix": 0,
+            "iy": 0,
+            "ip": "below"
+        },
+        {
+            "t": "139\/97 70 23:30",
+            "h": true,
+            "l": 1,
+            "c": false,
+            "n": false,
+            "nf": false,
+            "cl": false,
+            "cx": false,
+            "cc": [
+                {
+                    "v": "0",
+                    "op": "",
+                    "m": "sum",
+                    "up": true,
+                    "open": true
+                }
+            ],
+            "f": "",
+            "s": 0,
+            "col": "",
+            "bg": "",
+            "img": "",
+            "iw": 0,
+            "ix": 0,
+            "iy": 0,
+            "ip": "below"
+        },
+        {
+            "t": "18.11.26",
+            "h": true,
+            "l": 0,
+            "c": true,
+            "n": false,
+            "nf": false,
+            "cl": false,
+            "cx": false,
+            "cc": [
+                {
+                    "v": "0",
+                    "op": "",
+                    "m": "sum",
+                    "up": true,
+                    "open": true
+                }
+            ],
+            "f": "",
+            "s": 0,
+            "col": "",
+            "bg": "",
+            "img": "",
+            "iw": 0,
+            "ix": 0,
+            "iy": 0,
+            "ip": "below"
+        },
+        {
+            "t": "148\/104 65 18:00",
+            "h": true,
+            "l": 1,
+            "c": false,
+            "n": false,
+            "nf": false,
+            "cl": false,
+            "cx": false,
+            "cc": [
+                {
+                    "v": "0",
+                    "op": "",
+                    "m": "sum",
+                    "up": true,
+                    "open": true
+                }
+            ],
+            "f": "",
+            "s": 0,
+            "col": "",
+            "bg": "",
+            "img": "",
+            "iw": 0,
+            "ix": 0,
+            "iy": 0,
+            "ip": "below"
+        },
+        {
+            "t": "114\/83 63 19:15",
+            "h": true,
+            "l": 1,
+            "c": false,
+            "n": false,
+            "nf": false,
+            "cl": false,
+            "cx": false,
+            "cc": [
+                {
+                    "v": "0",
+                    "op": "",
+                    "m": "sum",
+                    "up": true,
+                    "open": true
+                }
+            ],
+            "f": "",
+            "s": 0,
+            "col": "",
+            "bg": "",
+            "img": "",
+            "iw": 0,
+            "ix": 0,
+            "iy": 0,
+            "ip": "below"
+        },
+        {
+            "t": "138\/98 67 23:40",
+            "h": true,
+            "l": 1,
+            "c": false,
+            "n": false,
+            "nf": false,
+            "cl": false,
+            "cx": false,
+            "cc": [
+                {
+                    "v": "0",
+                    "op": "",
+                    "m": "sum",
+                    "up": true,
+                    "open": true
+                }
+            ],
+            "f": "",
+            "s": 0,
+            "col": "",
+            "bg": "",
+            "img": "",
+            "iw": 0,
+            "ix": 0,
+            "iy": 0,
+            "ip": "below"
+        },
+        {
+            "t": "19.11.26",
+            "h": true,
+            "l": 0,
+            "c": false,
+            "n": false,
+            "nf": false,
+            "cl": false,
+            "cx": false,
+            "cc": [
+                {
+                    "v": "0",
+                    "op": "",
+                    "m": "sum",
+                    "up": true,
+                    "open": true
+                }
+            ],
+            "f": "",
+            "s": 0,
+            "col": "",
+            "bg": "",
+            "img": "",
+            "iw": 0,
+            "ix": 0,
+            "iy": 0,
+            "ip": "below"
+        },
+        {
+            "t": "20.11.26",
+            "h": true,
+            "l": 0,
+            "c": false,
+            "n": false,
+            "nf": false,
+            "cl": false,
+            "cx": false,
+            "cc": [],
+            "f": "",
+            "s": 0,
+            "col": "",
+            "bg": "",
+            "img": "",
+            "iw": 0,
+            "ix": 0,
+            "iy": 0,
+            "ip": "below"
+        }
+    ],
+    "share": [
+        {
+            "uid": 8,
+            "edit": true
+        },
+        {
+            "uid": 1,
+            "edit": true
+        }
+    ],
+    "owner": 2
+}

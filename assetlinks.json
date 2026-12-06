@@ -1,0 +1,14 @@
+[
+    {
+        "relation": [
+            "delegate_permission/common.handle_all_urls"
+        ],
+        "target": {
+            "namespace": "android_app",
+            "package_name": "site.kentok.lists",
+            "sha256_cert_fingerprints": [
+                "FE:0A:3A:82:E6:D5:B2:91:C3:C0:1F:55:7F:F5:55:F4:8E:85:98:50:7C:E4:6B:3C:6E:A2:F6:1B:18:7F:BB:96"
+            ]
+        }
+    }
+]

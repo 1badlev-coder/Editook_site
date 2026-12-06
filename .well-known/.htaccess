@@ -1,0 +1,8 @@
+<Files "assetlinks.json">
+<IfModule mod_mime.c>
+  ForceType application/json
+</IfModule>
+<IfModule mod_headers.c>
+  Header set Content-Type "application/json"
+</IfModule>
+</Files>

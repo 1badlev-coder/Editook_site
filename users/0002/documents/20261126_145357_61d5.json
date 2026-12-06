@@ -1,0 +1,29 @@
+{
+    "title": "Принтер DCP-1510R",
+    "cat": "",
+    "rev": 3,
+    "updated": 1795697081,
+    "items": [
+        {
+            "t": "Полосы пустые, пропуски ",
+            "h": true,
+            "l": 0,
+            "c": false,
+            "n": false,
+            "nf": false,
+            "cl": true,
+            "cx": false,
+            "cc": [],
+            "f": "",
+            "s": 0,
+            "col": "",
+            "bg": "",
+            "img": "",
+            "iw": 0,
+            "ix": 0,
+            "iy": 0,
+            "ip": "below"
+        }
+    ],
+    "owner": 2
+}
